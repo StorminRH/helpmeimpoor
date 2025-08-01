@@ -1,0 +1,15 @@
+{
+  "crons": [
+    {
+      "path": "/api/scrape",
+      "schedule": "0 */6 * * *",
+      "description": "Update prices every 6 hours"
+    }
+  ],
+  "env": {
+    "DATABASE_URL": "@database_url",
+    "NEXTAUTH_SECRET": "@nextauth_secret", 
+    "NEXTAUTH_URL": "@nextauth_url",
+    "CRON_SECRET": "@cron_secret"
+  }
+}
